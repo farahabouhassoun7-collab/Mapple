@@ -1,4 +1,4 @@
-import { Navigate,Route, Routes } from "react-router-dom"
+import { Route, Routes } from "react-router-dom"
 import Layout from "./Layout/Layout"
 import { lazy } from "react"
 
@@ -21,9 +21,8 @@ const App = () => {
        <Route path="/about" element={<About/>}/>
        <Route path="/pricing" element={<Pricing/>}/>
        <Route path="/products" element={<Products/>}/> 
-       <Route path="resources" element={<Resources/>}/>
-       <Route path="/not found" element={<ErrorPage/>}/> 
-       <Route path="*" element={<Navigate to={"/notfound"}/>} />
+       <Route path="/resources" element={<Resources/>}/>
+       <Route path="*" element={<ErrorPage/>}/> 
     </Routes>  
    </Layout>
   )
