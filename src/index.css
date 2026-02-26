@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+.center-container{
+    @apply mx-auto container px-4 sm:px-6 lg:px-8; 
+}
+.text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+}
+.max-w-lg {
+    max-width: var(--container-lg);
+}
+.max-w-2xl {
+    max-width: var(--container-2xl);
+}
+
+@theme{
+
+    /* background colors  */
+    --color-background-white:#ffffff;
+    --color-background-white2:oklab(1 0 0 / 0.05);
+    --color-background-lightgreen:#1eff00;
+    --color-background-lightgray:lab(66 -0.83 -8.17);
+    --color-background-darkgreen:#15b100;
+    --color-background-black:#000000;
+    --color-background-darkgray:oklab(0 0 0 / 0.5);
+
+   /* text colors */
+    --color-text-white:#ffffff;
+    --color-text-lightgreen:#1eff00;
+    --color-text-lightgray:lab(85 0.6 -2.18);
+    --color-text-darkyellow:lab(76 14.53 98.46);
+    --color-text-graybetweenld:lab(66 -0.83 -8.17);
+    --color-text-darkgray:lab(48 -0.39 -10.03);
+    --color-text-black:#000000;
+
+    /* file colors  */
+    --color-file-gray:#d1d5dc;
+    --color-file-darkyellow:lab(76 14.53 98.46);
+
+    /* border color */
+     --color-border-darkgray:#1e2939;
+     --color-border-black:lab(16 -1.18 -11.75);
+
+     /* size text Inter/sans-serif */
+     --text-1:14px;
+     --text-2:18px;
+     --text-3:16px;
+
+    /* weight text Inter/sans-serif */
+    --font-1:400;
+    --font-2:500;
+
+    /* line height Inter/sans-serif */
+    --leading-1:20px;    /*the most using */
+    --leading-2:28px;
+    --leading-3:24px;
+
+
+   /* Urbanist font size*/
+   --text-bigsize1:36px;
+   --text-bigsize2:42px;
+   --text-bigsize3:18px;
+   
+   /* Urbanist font weight*/
+   --font-bold1:700;
+   --font-bold2:800;
+}
+
+:root{
+    
+ /* background colors  */
+    --color-background-white:#ffffff;
+    --color-background-white2:oklab(1 0 0 / 0.05);
+    --color-background-lightgreen:#1eff00;
+    --color-background-lightgray:lab(66 -0.83 -8.17);
+    --color-background-darkgreen:#15b100;
+    --color-background-black:#000000;
+    --color-background-darkgray:oklab(0 0 0 / 0.5);
+
+   /* text colors */
+    --color-text-white:#ffffff;
+    --color-text-lightgreen:#1eff00;
+    --color-text-lightgray:lab(85 0.6 -2.18);
+    --color-text-darkyellow:lab(76 14.53 98.46);
+    --color-text-graybetweenld:lab(66 -0.83 -8.17);
+    --color-text-darkgray:lab(48 -0.39 -10.03);
+    --color-text-black:#000000;
+
+    /* file colors  */
+    --color-file-gray:#d1d5dc;
+    --color-file-darkyellow:lab(76 14.53 98.46);
+
+    /* border color */
+     --color-border-darkgray:lab(36 -1.59 -10.84);
+     --color-border-black:lab(16 -1.18 -11.75);
+
+     /* size text Inter/sans-serif */
+     --text-1:14px;
+     --text-2:18px;
+     --text-3:16px;
+
+    /* weight text Inter/sans-serif */
+    --font-1:400;
+    --font-2:500;
+
+    /* line height Inter/sans-serif */
+    --leading-1:20px;    /*the most using */
+    --leading-2:28px;
+    --leading-3:24px;
+
+
+   /* Urbanist font size*/
+   --text-bigsize1:36px;
+   --text-bigsize2:42px;
+   --text-bigsize3:18px;
+   
+   /* Urbanist font weight*/
+   --font-bold1:700;
+   --font-bold2:800;
+
+}
